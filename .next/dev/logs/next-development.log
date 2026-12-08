@@ -1,6 +1,0 @@
-{"timestamp":"00:00:01.104","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:02:57.793","source":"Server","level":"LOG","message":"✓ Compiled in 59ms"}
-{"timestamp":"00:04:24.689","source":"Server","level":"LOG","message":"✓ Compiled in 30ms"}
-{"timestamp":"00:08:15.493","source":"Server","level":"LOG","message":"✓ Compiled in 41ms"}
-{"timestamp":"00:08:24.247","source":"Server","level":"LOG","message":"✓ Compiled in 33ms"}
-{"timestamp":"00:08:42.259","source":"Server","level":"LOG","message":"✓ Compiled in 35ms"}
