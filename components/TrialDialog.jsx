@@ -258,12 +258,22 @@ export default function TrialDialog({ open, initialPlan, onClose }) {
 
               <div className="flex flex-wrap gap-2.5">
                 <a
-                  href={mapsUrl}
+                  href={`https://wa.me/${site.phone.replace("+", "")}?text=${encodeURIComponent(
+                    summaryText
+                  )}`}
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex min-h-11 items-center rounded-full bg-gold px-6 py-2.5 text-sm font-bold text-obsidian hover:bg-gold-bright"
                 >
-                  Open Directions ↗
+                  Send via WhatsApp
+                </a>
+                <a
+                  href={mapsUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex min-h-11 items-center rounded-full border border-white/20 px-5 py-2.5 text-sm font-semibold text-chalk hover:border-gold hover:text-gold"
+                >
+                  Directions ↗
                 </a>
                 <button
                   type="button"

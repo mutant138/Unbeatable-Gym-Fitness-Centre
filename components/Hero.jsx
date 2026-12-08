@@ -33,29 +33,28 @@ export default function Hero({ onOpenTrial }) {
             <svg aria-hidden="true" viewBox="0 0 20 20" className="h-4 w-4 fill-current">
               <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.96a1 1 0 0 0 .95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 0 0-.364 1.118l1.287 3.96c.3.922-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 0 0-1.176 0l-3.368 2.448c-.784.57-1.838-.196-1.539-1.118l1.287-3.96a1 1 0 0 0-.364-1.118L2.05 9.387c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 0 0 .95-.69l1.299-3.96Z" />
             </svg>
-            {site.rating} / 5
+            {site.rating} / 5 ({site.reviewCount} Reviews)
           </span>
           <span className="text-white/30" aria-hidden="true">
             •
           </span>
-          <span className="text-chalk/90">{site.reviewCount} Customer Reviews</span>
+          <span className="font-semibold text-chalk">Unisex AC</span>
           <span className="hidden text-white/30 sm:inline" aria-hidden="true">
             •
           </span>
-          <span className="hidden text-silver sm:inline">{site.locality}</span>
+          <span className="hidden text-gold/95 sm:inline">{site.relocatedNote}</span>
         </div>
 
         <h1 className="hero-rise-2 mt-6 max-w-5xl font-display text-[clamp(3.15rem,2.1rem+5.2vw,6.8rem)] font-extrabold uppercase leading-[0.89] tracking-tight">
-          Become{" "}
-          <span className="text-gold">Unbeatable</span>.
+          Work Hard.
           <br />
-          Train With Purpose.
+          Stay <span className="text-gold">Unbeatable</span>.
         </h1>
 
         <p className="hero-rise-3 mt-5 max-w-2xl text-base text-chalk/85 sm:text-lg">
-          {site.name} is Ahimsapuram’s premier strength and conditioning hub—built
-          around heavy free weights, dedicated cardio, functional turf, and
-          supportive coaching in the heart of Sellur, Madurai.
+          {site.name} is now at our new Unisex AC facility on{" "}
+          <strong className="text-chalk">Anna Nagar Main Road, Madurai</strong>{" "}
+          ({site.landmark})—built for strength, cardio conditioning, and guided coaching.
         </p>
 
         <div className="hero-rise-3 mt-8 flex flex-wrap items-center gap-3.5">
@@ -69,10 +68,10 @@ export default function Hero({ onOpenTrial }) {
           </button>
 
           <a
-            href="#zones"
+            href={`tel:${site.phone}`}
             className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/25 bg-white/5 px-7 py-3.5 text-base font-semibold text-chalk backdrop-blur-sm transition hover:border-gold hover:text-gold"
           >
-            Explore Training Zones
+            Call {site.phoneLabel}
           </a>
 
           <a

@@ -34,7 +34,7 @@ export default function Reviews() {
 
           <p className="mt-2 text-sm text-silver">
             Based on <strong className="text-chalk">{site.reviewCount} customer reviews</strong> in
-            Ahimsapuram, Madurai
+            Madurai
           </p>
 
           <div className="mt-6 space-y-2.5 border-t border-white/10 pt-5">
@@ -62,7 +62,8 @@ export default function Reviews() {
           </h2>
           <p className="mt-3 max-w-2xl text-base text-obsidian/75">
             Consistent hygiene, well-kept machines, and welcoming coaches have earned{" "}
-            {site.name} a 4.9/5 reputation across Sellur and Ahimsapuram.
+            {site.name} a 4.9/5 reputation—now continuing in our expanded Unisex AC home on Anna
+            Nagar Main Road.
           </p>
 
           <div className="mt-8 grid gap-5 md:grid-cols-3">

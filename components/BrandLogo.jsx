@@ -26,7 +26,7 @@ export default function BrandLogo({ size = "md", showSubtitle = true, lightText 
         </span>
         {showSubtitle && (
           <span className={`mt-0.5 text-[0.68rem] font-medium uppercase tracking-[0.16em] ${subColor}`}>
-            {site.tagline} · Madurai
+            Unisex AC · Anna Nagar
           </span>
         )}
       </span>

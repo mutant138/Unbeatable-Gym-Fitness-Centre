@@ -40,7 +40,7 @@ export default function About() {
                 {site.rating}★ Rated Facility
               </p>
               <p className="text-xs text-silver">
-                Trusted by {site.reviewCount} local reviewers in Sellur &amp; Ahimsapuram
+                Unisex AC · Trusted by {site.reviewCount} reviewers across Madurai
               </p>
             </div>
           </div>
@@ -51,11 +51,12 @@ export default function About() {
             Training Philosophy
           </p>
           <h2 className="mt-3 font-display text-[clamp(2.25rem,1.6rem+2.8vw,3.75rem)] font-extrabold uppercase leading-[0.95] text-obsidian">
-            Built for consistent progress—whether day one or year five
+            Built for consistent progress—now in Anna Nagar
           </h2>
           <p className="mt-4 max-w-2xl text-base text-obsidian/75 sm:text-lg">
-            At {site.name}, great workouts aren’t left to guesswork. Every member gets a
-            clear structure, clean equipment, and practical guidance on 50 Feet Road.
+            At {site.name}, great workouts aren’t left to guesswork. Shifted from Sellur to our
+            air-conditioned unisex space at Ferouz Tower, every member gets clear structure and
+            practical guidance.
           </p>
 
           <ol className="mt-8 grid gap-5 sm:grid-cols-3">

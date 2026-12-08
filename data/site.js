@@ -4,18 +4,23 @@ const U = (id, w = 1400) =>
 export const site = {
   name: "Unbeatable Gym & Fitness Centre",
   short: "Unbeatable",
-  tagline: "Fitness Centre",
+  tagline: "Unisex AC Fitness Centre",
+  motto: "Work Hard, Stay Unbeatable",
   rating: "4.9",
   reviewCount: 56,
-  landmark: "Near City Maxon, 50 Feet Road",
-  locality: "Ahimsapuram, Sellur, Madurai",
+  phone: "+917904303263",
+  phoneLabel: "79043 03263",
+  landmark: "Opposite Post Office, Ferouz Tower",
+  locality: "Anna Nagar, Madurai",
+  relocatedNote: "Shifted from Sellur to Anna Nagar",
   address:
-    "No 1/5, Near City Maxon, Sellur, 50 Feet Road, Ahimsapuram 8th Street, Madurai-625014",
-  shortAddress: "No 1/5, 50 Feet Road, Ahimsapuram 8th St, Sellur, Madurai",
+    "383, Anna Nagar Main Road, Anna Nagar, Madurai - 625020, Opposite Post Office, Ferouz Tower",
+  shortAddress:
+    "383, Anna Nagar Main Road, Opp. Post Office, Ferouz Tower, Madurai - 625020",
   logo: "/unbeatable-gym-and-fitness-centre-madurai-gyms-x4bzw4psjq.webp",
   logoPng: "/logo.png",
   mapQuery:
-    "Unbeatable Gym & Fitness Centre, No 1/5, Near City Maxon, Sellur, 50 Feet Road, Ahimsapuram 8th Street, Madurai 625014",
+    "383, Anna Nagar Main Road, Opposite Post Office, Ferouz Tower, Anna Nagar, Madurai 625020",
 };
 
 export const images = {
@@ -31,7 +36,7 @@ export const images = {
     },
     {
       src: U("photo-1571902943202-507ec2618e8f", 1100),
-      caption: "Clean, well-lit training floor built for daily progression",
+      caption: "Air-conditioned unisex training floor built for daily progression",
     },
     {
       src: U("photo-1540497077202-7c8a3999166f", 1100),
@@ -55,8 +60,8 @@ export const nav = [
 export const stats = [
   { value: "4.9 / 5", label: "Customer rating" },
   { value: "56+", label: "Verified reviews" },
-  { value: "3 Zones", label: "Strength, cardio & turf" },
-  { value: "Sellur", label: "Ahimsapuram 8th St, Madurai" },
+  { value: "Unisex AC", label: "Air-conditioned floor" },
+  { value: "Anna Nagar", label: "Main Road · Madurai 625020" },
 ];
 
 export const pillars = [
@@ -132,12 +137,12 @@ export const zones = [
 ];
 
 export const amenities = [
+  "Unisex AC training floor",
   "Heavy dumbbell & barbell bay",
   "Plate-loaded & cable machines",
   "Cardio & endurance line",
   "Kettlebells & functional turf",
   "Personal training guidance",
-  "Clean changing & locker area",
 ];
 
 export const reviewHighlights = [
@@ -145,21 +150,21 @@ export const reviewHighlights = [
     quote:
       "Well-maintained equipment, motivating atmosphere, and trainers who actually pay attention to your posture and form every day.",
     author: "Verified Member",
-    area: "Ahimsapuram, Madurai",
+    area: "Anna Nagar, Madurai",
     tag: "Strength & Coaching",
   },
   {
     quote:
-      "Easily one of the cleanest and friendliest gyms near 50 Feet Road. Great energy in both morning and evening batches.",
+      "Loved training with them in Sellur and excited to continue in the new AC space on Anna Nagar Main Road. Great energy in every batch.",
     author: "Verified Member",
-    area: "Sellur, Madurai",
+    area: "Sellur → Anna Nagar",
     tag: "Atmosphere & Hygiene",
   },
   {
     quote:
-      "Joined as a complete beginner and felt comfortable from day one. Solid value for money and supportive crowd.",
+      "Joined as a complete beginner and felt comfortable from day one. Solid value for money and supportive unisex environment.",
     author: "Verified Member",
-    area: "Madurai 625014",
+    area: "Madurai 625020",
     tag: "Beginner Friendly",
   },
 ];
@@ -168,7 +173,7 @@ export const plans = [
   {
     name: "Monthly",
     badge: "Flexible Start",
-    note: "Ideal to experience the floor, equipment, and coaching atmosphere with zero long-term lock-in.",
+    note: "Ideal to experience our Unisex AC floor, equipment, and coaching atmosphere with zero long-term lock-in.",
     perks: [
       "Full access to strength & cardio zones",
       "Basic onboarding orientation",

@@ -15,19 +15,19 @@ const condensed = Barlow_Condensed({
 });
 
 export const metadata = {
-  title: `${site.name} | Ahimsapuram, Madurai`,
-  description: `${site.name} — Rated ${site.rating}/5 across ${site.reviewCount} customer reviews. Located at ${site.address}. Strength training, cardio deck, functional conditioning, and personal coaching.`,
+  title: `${site.name} | Unisex AC Gym · Anna Nagar, Madurai`,
+  description: `${site.name} — Unisex AC fitness centre now in Anna Nagar (shifted from Sellur). Rated ${site.rating}/5 across ${site.reviewCount} customer reviews. Address: ${site.address}. Contact: ${site.phoneLabel}.`,
   keywords: [
     "Unbeatable Gym",
     "Unbeatable Gym & Fitness Centre",
-    "Gym in Ahimsapuram",
-    "Gym in Sellur Madurai",
-    "Fitness Centre Madurai 625014",
-    "50 Feet Road Gym Madurai",
+    "Unisex AC Gym in Anna Nagar Madurai",
+    "Gym on Anna Nagar Main Road Madurai",
+    "Fitness Centre Madurai 625020",
+    "Ferouz Tower Gym Anna Nagar",
   ],
   openGraph: {
-    title: `${site.name} | Madurai`,
-    description: `Rated ${site.rating}/5 (${site.reviewCount} reviews) · ${site.address}`,
+    title: `${site.name} | Anna Nagar, Madurai`,
+    description: `Unisex AC · Rated ${site.rating}/5 (${site.reviewCount} reviews) · ${site.address} · Call ${site.phoneLabel}`,
     type: "website",
     images: [
       {

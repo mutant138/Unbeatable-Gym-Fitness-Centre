@@ -115,6 +115,23 @@ export default function Navbar({ onOpenTrial }) {
           </nav>
 
           <div className="flex items-center gap-3">
+            <a
+              href={`tel:${site.phone}`}
+              className="hidden min-h-11 items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-semibold text-chalk transition hover:border-gold hover:text-gold xl:inline-flex"
+            >
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                className="h-4 w-4 text-gold"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+              >
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92Z" />
+              </svg>
+              <span>{site.phoneLabel}</span>
+            </a>
+
             <button
               type="button"
               onClick={() => onOpenTrial?.("Free Trial Pass")}
@@ -205,6 +222,12 @@ export default function Navbar({ onOpenTrial }) {
             </ul>
 
             <div className="mt-8 space-y-3 border-t border-white/10 pt-5">
+              <a
+                href={`tel:${site.phone}`}
+                className="flex min-h-12 w-full items-center justify-center gap-2 rounded-full border border-white/20 bg-white/5 px-5 py-3 text-sm font-bold text-chalk transition hover:border-gold hover:text-gold"
+              >
+                <span>Call {site.phoneLabel}</span>
+              </a>
               <button
                 type="button"
                 onClick={() => {

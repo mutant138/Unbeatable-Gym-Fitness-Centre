@@ -3,7 +3,7 @@ export default function manifest() {
     name: "Unbeatable Gym & Fitness Centre",
     short_name: "Unbeatable Gym",
     description:
-      "Top-rated 4.9/5 fitness facility in Ahimsapuram, Sellur, Madurai. Strength training, cardio conditioning, and personal coaching.",
+      "Unisex AC fitness centre rated 4.9/5 in Anna Nagar, Madurai (625020). Strength training, cardio conditioning, and personal coaching.",
     start_url: "/",
     display: "standalone",
     background_color: "#090b0d",

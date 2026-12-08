@@ -9,6 +9,12 @@ export default function Footer() {
           <div className="space-y-3">
             <BrandLogo size="md" />
             <p className="max-w-md text-sm text-silver">{site.address}</p>
+            <p className="text-sm font-semibold text-chalk">
+              Contact:{" "}
+              <a href={`tel:${site.phone}`} className="text-gold hover:underline">
+                {site.phoneLabel}
+              </a>
+            </p>
           </div>
 
           <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
@@ -22,7 +28,7 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col justify-between gap-3 border-t border-white/10 pt-6 text-xs text-silver/85 sm:flex-row sm:items-center">
           <p>
-            © {new Date().getFullYear()} {site.name}. Ahimsapuram, Sellur, Madurai.
+            © {new Date().getFullYear()} {site.name}. {site.locality} · {site.motto}.
           </p>
           <p className="inline-flex items-center gap-1.5 text-gold">
             <span aria-hidden="true">★</span>
