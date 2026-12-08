@@ -1,0 +1,14 @@
+{
+  "app": {
+    "[project]/app/page": [
+      "static/media/c52d0a8a47055bb1-s.p.2p4adm_386h58.woff2",
+      "static/media/b5363c3b0545cfa1-s.p.0s4utfvp8prsy.woff2",
+      "static/media/8d472e246568d62d-s.p.22ggkaf3lyu8c.woff2",
+      "static/media/066ba92c8fc1c222-s.p.3lj349bs9hfu1.woff2",
+      "static/media/2da4f60ed3b00b11-s.p.0xxdg0o7uh536.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}
